@@ -1,0 +1,175 @@
+\begin{thebibliography}{10}
+
+\bibitem{BadithelaSeiler2019}
+Apurva Badithela and Peter Seiler.
+\newblock Analysis of the heavy-ball algorithm using integral quadratic
+  constraints.
+\newblock In {\em 2019 American Control Conference}, pages 4081--4085. IEEE,
+  2019.
+
+\bibitem{DKP2018}
+Marina Danilova, Anastasiia Kulakova, and Boris Polyak.
+\newblock Non-monotone behavior of the heavy ball method.
+\newblock In {\em Difference Equations and Discrete Dynamical Systems with
+  Applications}, pages 213--230. Springer, 2020.
+\newblock doi:\url{10.1007/978-3-030-35502-9_9}. Preprint
+  arXiv:\href{https://arxiv.org/abs/1811.00658}{1811.00658}.
+
+\bibitem{Lean4}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, pages 625--635. Springer,
+  2021.
+\newblock doi:\url{10.1007/978-3-030-79876-5_37}.
+
+\bibitem{DroriTaylor2021}
+Yoel Drori and Adrien Taylor.
+\newblock On the oracle complexity of smooth strongly convex minimization.
+\newblock {\em Journal of Complexity}, 68:101590, 2022.
+\newblock doi:\url{10.1016/j.jco.2021.101590}.
+
+\bibitem{DroriTeboulle2014}
+Yoel Drori and Marc Teboulle.
+\newblock Performance of first-order methods for smooth convex minimization: a
+  novel approach.
+\newblock {\em Mathematical Programming}, 145:451--482, 2014.
+\newblock doi:\url{10.1007/s10107-013-0653-0}.
+
+\bibitem{FHDA2026}
+Konstantinos Fotopoulos, Michael Helcig, Karl Deck, and Jannis Alsbach.
+\newblock Non-acceleration of the heavy-ball method in {1D}, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2610.25104}{2610.25104}.
+
+\bibitem{GFJ2014}
+Euhanna Ghadimi, Hamid~Reza Feyzmahdavian, and Mikael Johansson.
+\newblock Global convergence of the heavy-ball method for convex optimization,
+  2014.
+\newblock arXiv:\href{https://arxiv.org/abs/1412.7457}{1412.7457}.
+
+\bibitem{GTD2025}
+Baptiste Goujaud, Adrien Taylor, and Aymeric Dieuleveut.
+\newblock Open problem: Two riddles in heavy-ball dynamics, 2025.
+\newblock arXiv:\href{https://arxiv.org/abs/2502.19916}{2502.19916}.
+
+\bibitem{GTD2023}
+Baptiste Goujaud, Adrien Taylor, and Aymeric Dieuleveut.
+\newblock Provable non-accelerations of the heavy-ball method.
+\newblock {\em Mathematical Programming}, 2025.
+\newblock Published online October 2025, doi:\url{10.1007/s10107-025-02269-2}.
+  Preprint arXiv:\href{https://arxiv.org/abs/2307.11291}{2307.11291} (2023).
+
+\bibitem{HeZhang2026}
+Chang He and Shuzhong Zhang.
+\newblock Heavy-ball method under randomized schedules, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2609.09743}{2609.09743}.
+
+\bibitem{Hernanz2026}
+Marcos Hernanz.
+\newblock The optimal rate constant of heavy-ball momentum on smooth strongly
+  convex functions, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2611.12310}{2611.12310}, version 2,
+  30 November 2026.
+
+\bibitem{KW2024}
+Sebastian Kassing and Simon Weissmann.
+\newblock Polyak's heavy ball method achieves accelerated local rate of
+  convergence under {P}olyak--{{\L}}ojasiewicz inequality, 2024.
+\newblock arXiv:\href{https://arxiv.org/abs/2410.16849}{2410.16849}, version 2,
+  January 2026.
+
+\bibitem{LRP2016}
+Laurent Lessard, Benjamin Recht, and Andrew Packard.
+\newblock Analysis and design of optimization algorithms via integral quadratic
+  constraints.
+\newblock {\em SIAM Journal on Optimization}, 26(1):57--95, 2016.
+\newblock doi:\url{10.1137/15M1009597}.
+
+\bibitem{LiEtAl2024}
+Chenyi Li, Ziyu Wang, Wanyi He, Yuxuan Wu, Shengyang Xu, and Zaiwen Wen.
+\newblock Formalization of complexity analysis of the first-order algorithms
+  for convex optimization, 2024.
+\newblock arXiv:\href{https://arxiv.org/abs/2403.11437}{2403.11437}.
+
+\bibitem{LWSCLQ2026}
+Kang Liu, Quanen Wu, Zhan Sun, Mengxiao Chen, Suyan Li, and Bohao Qu.
+\newblock Sharp initialization guarantees for the heavy-ball method, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2610.10369}{2610.10369}.
+
+\bibitem{MaZhang2026}
+Jianhao Ma and Jingzhao Zhang.
+\newblock A lower bound for the heavy-ball method on smooth convex functions,
+  2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2609.08656}{2609.08656}.
+
+\bibitem{Nesterov1983}
+Yu.~E. Nesterov.
+\newblock A method of solving a convex programming problem with convergence
+  rate {$O(1/k^2)$}.
+\newblock {\em Doklady Akademii Nauk SSSR}, 269(3):543--547, 1983.
+\newblock In Russian.
+
+\bibitem{Nesterov2018}
+Yurii Nesterov.
+\newblock {\em Lectures on Convex Optimization}, volume 137 of {\em Springer
+  Optimization and Its Applications}.
+\newblock Springer, 2018.
+
+\bibitem{Orvieto2026}
+Antonio Orvieto.
+\newblock Heavy-ball acceleration beyond quadratics via {V}erlet energies,
+  2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2612.10227}{2612.10227}.
+
+\bibitem{PVT2026b}
+Dmitry Pasechnyuk-Vilensky and Martin Tak{\'a}{\v{c}}.
+\newblock Exact (non-)accelerations of heavy-ball discretizations, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2611.13584}{2611.13584}. Lean
+  package named in the paper:
+  \url{https://github.com/dmivilensky/PolynomialRealizationsProgram/tree/main/nesterov}.
+
+\bibitem{PVT2026a}
+Dmitry Pasechnyuk-Vilensky and Martin Tak{\'a}{\v{c}}.
+\newblock Two answers on heavy-ball dynamics, 2026.
+\newblock arXiv:\href{https://arxiv.org/abs/2610.09912}{2610.09912}, version 2.
+  Lean package named in the paper:
+  \url{https://github.com/dmivilensky/PolynomialRealizationsProgram/tree/main/polyak}.
+
+\bibitem{Polyak1964}
+B.~T. Polyak.
+\newblock Some methods of speeding up the convergence of iteration methods.
+\newblock {\em USSR Computational Mathematics and Mathematical Physics},
+  4(5):1--17, 1964.
+\newblock doi:\url{10.1016/0041-5553(64)90137-5}.
+
+\bibitem{TVL2018}
+Adrien Taylor, Bryan Van~Scoy, and Laurent Lessard.
+\newblock Lyapunov functions for first-order methods: tight automated
+  convergence guarantees.
+\newblock In {\em Proceedings of the 35th International Conference on Machine
+  Learning}, volume~80 of {\em PMLR}, pages 4897--4906, 2018.
+
+\bibitem{THG2017}
+Adrien~B. Taylor, Julien~M. Hendrickx, and Fran{\c{c}}ois Glineur.
+\newblock Smooth strongly convex interpolation and exact worst-case performance
+  of first-order methods.
+\newblock {\em Mathematical Programming}, 161:307--345, 2017.
+\newblock doi:\url{10.1007/s10107-016-1009-3}.
+
+\bibitem{Mathlib2020}
+{The mathlib Community}.
+\newblock The {Lean} mathematical library.
+\newblock In {\em Proceedings of the 9th ACM SIGPLAN International Conference
+  on Certified Programs and Proofs}, 2020.
+\newblock doi:\url{10.1145/3372885.3373824}.
+
+\bibitem{WLWH2022}
+Jun-Kun Wang, Chi-Heng Lin, Andre Wibisono, and Bin Hu.
+\newblock Provable acceleration of heavy ball beyond quadratics for a class of
+  {P}olyak--{{\L}}ojasiewicz functions when the non-convexity is averaged-out.
+\newblock In {\em Proceedings of the 39th International Conference on Machine
+  Learning}, volume 162 of {\em PMLR}, 2022.
+\newblock Corrected version with erratum:
+  arXiv:\href{https://arxiv.org/abs/2206.11872}{2206.11872}, version 3, August
+  2023.
+
+\end{thebibliography}
