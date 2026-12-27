@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper. It is a research preprint and has not been peer reviewed."
+title: "One function against every tuning: finite-time lower bounds for the heavy-ball method with a logarithmic-dimensional construction"
+type: software
+abstract: "AI-assisted research preprint, not peer reviewed, with LaTeX source, Lean 4 proofs, programs and raw results."
+authors:
+  - given-names: Akshay
+    family-names: Menpara
+    affiliation: "Independent Researcher, India; Uncharted Research Project"
+version: "1.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/luffyxak/Uncharted-Research"
+keywords:
+  - heavy-ball method
+  - momentum
+  - first-order methods
+  - lower bounds
+  - smooth strongly convex optimization
+  - formal verification
+  - Lean
+preferred-citation:
+  type: generic
+  title: "One function against every tuning: finite-time lower bounds for the heavy-ball method with a logarithmic-dimensional construction"
+  authors:
+    - given-names: Akshay
+      family-names: Menpara
+      affiliation: "Independent Researcher, India; Uncharted Research Project"
+  version: "1.0"
+  date-released: "2026-12-27"
+  year: 2026
+  month: 12
+  url: "https://github.com/luffyxak/Uncharted-Research"
+  notes: "Research preprint, version 1.0. Not peer reviewed."
