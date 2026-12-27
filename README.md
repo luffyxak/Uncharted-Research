@@ -132,6 +132,7 @@ grand-mission-2/      Mission II
 grand-mission/        Mission I
 PROVENANCE.md         fingerprints of the proof files, what was left out
 CITATION.cff          citation data
+LICENSES.md           which licence covers which file
 SHA256SUMS            checksum of every file
 ```
 
@@ -176,4 +177,4 @@ There is no DOI or arXiv number. The same data are in [CITATION.cff](CITATION.cf
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, please ask the author before reusing the text, the proofs or the code.
+Code and Lean proofs: [Apache License 2.0](LICENSE). Paper, documents, figures and raw results: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). [LICENSES.md](LICENSES.md) lists the files and what is not covered.

@@ -10,6 +10,7 @@ authors:
 version: "1.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/luffyxak/Uncharted-Research"
+license: Apache-2.0
 keywords:
   - heavy-ball method
   - momentum
@@ -30,4 +31,5 @@ preferred-citation:
   year: 2026
   month: 12
   url: "https://github.com/luffyxak/Uncharted-Research"
+  license: CC-BY-4.0
   notes: "Research preprint, version 1.0. Not peer reviewed."
