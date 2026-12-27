@@ -1,0 +1,236 @@
+✔ [2200/2339] Built Pack
+✔ [2201/2339] Built Checker
+✔ [2202/2339] Built Projection
+✔ [2203/2339] Built Scalar
+✔ [2204/2339] Built Sem
+✔ [2205/2339] Built Prox
+✔ [2206/2339] Built Sum
+ℹ [2207/2339] Built Ceiling
+info: grand-mission-3/lean/Ceiling.lean:165:0: 'Tuning.ceiling_560' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2208/2339] Built Const.Polygon
+✔ [2209/2339] Built Sem2
+✔ [2210/2339] Built Const.Interp
+✔ [2211/2339] Built Block
+ℹ [2212/2339] Built Bounds.Ceil559
+info: grand-mission-4/lean/Bounds/Ceil559.lean:77:0: 'Tuning.ceiling_559' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2213/2339] Built Bounds.Ceil528
+info: grand-mission-4/lean/Bounds/Ceil528.lean:132:0: 'Tuning.Ceil528.ceiling_528' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2214/2339] Built Quad
+✔ [2215/2339] Built Sem3
+✔ [2216/2339] Built Tower.Space
+✔ [2217/2339] Built Scale
+✔ [2218/2339] Built Nes
+✔ [2219/2339] Built Tower.Phase
+⚠ [2220/2339] Built Const.Spiral
+✔ [2221/2339] Built NegA
+✔ [2222/2339] Built Taylor
+✔ [2223/2339] Built Tower.Poly
+✔ [2224/2339] Built Tower.QuadNeg
+⚠ [2225/2339] Built Const.Growth
+✔ [2226/2339] Built Tower.Lock
+✔ [2227/2339] Built NegB
+✔ [2228/2339] Built Imp
+✔ [2229/2339] Built CellSound
+✔ [2230/2339] Built NegC
+✔ [2231/2339] Built Tower.Gate
+✔ [2232/2339] Built Const.Cases
+✔ [2233/2339] Built Blk
+⚠ [2234/2339] Built Tower.Neg
+⚠ [2235/2339] Built Outer
+⚠ [2236/2339] Built Qd
+✔ [2237/2339] Built Cover
+✔ [2238/2339] Built Cert.Cells
+✔ [2239/2339] Built Gen
+✔ [2240/2339] Built Cert.Col
+✔ [2241/2339] Built Cert.QP
+✔ [2242/2339] Built Combine
+⚠ [2243/2339] Built Tower.Ladder
+✔ [2244/2339] Built Cert.B31
+✔ [2245/2339] Built Cert.B35
+✔ [2246/2339] Built Cert.B27
+⚠ [2247/2339] Built Const.SpiralPiece
+✔ [2248/2339] Built Tower.Piece
+✔ [2249/2339] Built Cert.B23
+✔ [2250/2339] Built Cert.B19
+✔ [2251/2339] Built Cert.B15
+✔ [2252/2339] Built Cert.B3
+✔ [2253/2339] Built Cert.B38
+✔ [2254/2339] Built Cert.B7
+✔ [2255/2339] Built Cert.B30
+✔ [2256/2339] Built Cert.B11
+✔ [2257/2339] Built Cert.B26
+✔ [2258/2339] Built Cert.B34
+✔ [2259/2339] Built Cert.B22
+✔ [2260/2339] Built Cert.B14
+✔ [2261/2339] Built Cert.B18
+✔ [2262/2339] Built Cert.B2
+✔ [2263/2339] Built Cert.B37
+✔ [2264/2339] Built Cert.B6
+✔ [2265/2339] Built Cert.B10
+✔ [2266/2339] Built Cert.B29
+✔ [2267/2339] Built Cert.B25
+✔ [2268/2339] Built Cert.B33
+✔ [2269/2339] Built Cert.B21
+✔ [2270/2339] Built Cert.B17
+✔ [2271/2339] Built Cert.B13
+✔ [2272/2339] Built Cert.B5
+✔ [2273/2339] Built Cert.B1
+✔ [2274/2339] Built Cert.B32
+✔ [2275/2339] Built Cert.B36
+✔ [2276/2339] Built Cert.B28
+✔ [2277/2339] Built Cert.B9
+✔ [2278/2339] Built Cert.B24
+✔ [2279/2339] Built Cert.B20
+✔ [2280/2339] Built Cert.B16
+✔ [2281/2339] Built Cert.B0
+✔ [2282/2339] Built Bounds.GenN
+✔ [2283/2339] Built Cert.B4
+✔ [2284/2339] Built Cert.B8
+✔ [2285/2339] Built Cert.B12
+✔ [2286/2339] Built Cert.T37
+✔ [2287/2339] Built Cert.T36
+✔ [2288/2339] Built Cert.T34
+✔ [2289/2339] Built Cert.T35
+✔ [2290/2339] Built Cert.T33
+✔ [2291/2339] Built Cert.T32
+✔ [2292/2339] Built Cert.T30
+✔ [2293/2339] Built Cert.T31
+✔ [2294/2339] Built Cert.T29
+✔ [2295/2339] Built Cert.T28
+✔ [2296/2339] Built Cert.T26
+✔ [2297/2339] Built Cert.T27
+✔ [2298/2339] Built Cert.T25
+✔ [2299/2339] Built Cert.T24
+✔ [2300/2339] Built Cert.T22
+✔ [2301/2339] Built Cert.T23
+✔ [2302/2339] Built Cert.T21
+✔ [2303/2339] Built Cert.T20
+✔ [2304/2339] Built Cert.T19
+✔ [2305/2339] Built Cert.T18
+✔ [2306/2339] Built Cert.T17
+✔ [2307/2339] Built Cert.T16
+✔ [2308/2339] Built Cert.T14
+✔ [2309/2339] Built Cert.T15
+✔ [2310/2339] Built Cert.T13
+✔ [2311/2339] Built Cert.T11
+✔ [2312/2339] Built Cert.T12
+✔ [2313/2339] Built Cert.T10
+✔ [2314/2339] Built Cert.T8
+✔ [2315/2339] Built Cert.T9
+✔ [2316/2339] Built Cert.T7
+✔ [2317/2339] Built Cert.T6
+✔ [2318/2339] Built Cert.T5
+✔ [2319/2339] Built Cert.T2
+✔ [2320/2339] Built Cert.T4
+✔ [2321/2339] Built Tower.Cases
+✔ [2322/2339] Built Cert.T0
+✔ [2323/2339] Built Cert.T1
+✔ [2324/2339] Built Bounds.N1
+✔ [2325/2339] Built Bounds.N2
+✔ [2326/2339] Built Cert.T3
+✔ [2327/2339] Built Const.FiniteTime
+✔ [2328/2339] Built Bounds.N3
+✔ [2329/2339] Built Bounds.N0
+✔ [2330/2339] Built Cert.Columns
+✔ [2331/2339] Built Tower.Window
+✔ [2332/2339] Built Cert.Blocks
+✔ [2333/2339] Built Bounds.BlocksN
+ℹ [2334/2339] Built Main
+info: grand-mission-3/lean/Main.lean:61:0: 'Tuning.heavy_ball_needs_more_than_290' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2335/2339] Built Tower.Main
+✔ [2336/2339] Built Bounds.Nes165
+✔ [2337/2339] Built Tower.Hit
+ℹ [2338/2339] Built All
+info: grand-mission-4/lean/All.lean:9:0: structure Tuning.IsClass.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (μ L : ℝ) (f : E → ℝ)
+  (g : E → E) : Prop
+number of parameters: 7
+fields:
+  Tuning.IsClass.lower : ∀ (x y : E), μ / 2 * ‖y - x‖ ^ 2 ≤ f y - f x - inner ℝ (g x) (y - x)
+  Tuning.IsClass.upper : ∀ (x y : E), f y - f x - inner ℝ (g x) (y - x) ≤ L / 2 * ‖y - x‖ ^ 2
+constructor:
+  Tuning.IsClass.mk.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {μ L : ℝ} {f : E → ℝ}
+    {g : E → E} (lower : ∀ (x y : E), μ / 2 * ‖y - x‖ ^ 2 ≤ f y - f x - inner ℝ (g x) (y - x))
+    (upper : ∀ (x y : E), f y - f x - inner ℝ (g x) (y - x) ≤ L / 2 * ‖y - x‖ ^ 2) : IsClass μ L f g
+info: grand-mission-4/lean/All.lean:10:0: def Tuning.hb.{u_1} : {E : Type u_1} → [inst : AddCommGroup E] → [Module ℝ E] → (E → E) → ℝ → ℝ → E → E → ℕ → E :=
+fun {E} [AddCommGroup E] [Module ℝ E] g β γ x₀ x₁ x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → E) x with
+      | 0 => fun x => x₀
+      | 1 => fun x => x₁
+      | t.succ.succ => fun x => x.1 + β • (x.1 - x.2.1) - γ • g x.1)
+      f
+info: grand-mission-4/lean/All.lean:11:0: def Tuning.nes.{u_1} : {E : Type u_1} → [inst : AddCommGroup E] → [Module ℝ E] → (E → E) → ℝ → E → ℕ → E :=
+fun {E} [AddCommGroup E] [Module ℝ E] g β x₀ x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → E) x with
+      | 0 => fun x => x₀
+      | 1 => fun x => x₀ - g x₀
+      | t.succ.succ => fun x => x.1 + β • (x.1 - x.2.1) - g (x.1 + β • (x.1 - x.2.1)))
+      f
+info: grand-mission-4/lean/All.lean:12:0: @universal : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 100000 →
+      ∀ {m : ℕ},
+        1 ≤ 2 ^ m * μ →
+          2 ^ m * μ ≤ 2 →
+            ∃ f g x₀,
+              IsClass μ 1 f g ∧
+                f 0 = 0 ∧
+                  g 0 = 0 ∧
+                    (∀ (x : PiLp 2 fun x => W3), 0 ≤ f x) ∧
+                      0 < f x₀ ∧
+                        (∀ (β γ : ℝ) (t : ℕ),
+                            ↑(t + 1) * μ ^ 2 ≤ 1 →
+                              μ ^ 6 * (1 - 200 * μ) ^ (2 * t) * f x₀ ≤ f (hb g β γ x₀ x₀ (t + 1))) ∧
+                          ∀ (t : ℕ), f (nes g ((1 - √μ) / (1 + √μ)) x₀ t) ≤ 2 * (1 - √μ) ^ t * f x₀
+info: grand-mission-4/lean/All.lean:13:0: universal_dim : ∀ (m : ℕ), Module.finrank ℝ (PiLp 2 fun x => W3) = 18 * m + 33
+info: grand-mission-4/lean/All.lean:14:0: @first_hitting : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 100000 →
+      ∃ m f g x₀,
+        2 ^ m * μ ≤ 2 ∧
+          IsClass μ 1 f g ∧
+            f 0 = 0 ∧
+              g 0 = 0 ∧
+                (∀ (x : PiLp 2 fun x => W3), 0 ≤ f x) ∧
+                  0 < f x₀ ∧
+                    ∀ (ε : ℝ),
+                      Real.exp (-(1 / μ)) ≤ ε →
+                        ε ≤ μ ^ 12 →
+                          (∀ (β γ : ℝ) (t : ℕ),
+                              f (hb g β γ x₀ x₀ (t + 1)) ≤ ε * f x₀ → Real.log (1 / ε) / (802 * μ) ≤ ↑t) ∧
+                            ∀ (t : ℕ), Real.log (2 / ε) / √μ ≤ ↑t → f (nes g ((1 - √μ) / (1 + √μ)) x₀ t) ≤ ε * f x₀
+info: grand-mission-4/lean/All.lean:15:0: @Const.constant_accuracy : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 1000 →
+      ∃ ι x f g a,
+        IsClass μ 1 f g ∧
+          f 0 = 0 ∧
+            g 0 = 0 ∧
+              (∀ (x : PiLp 2 fun x => Const.V), 0 ≤ f x) ∧
+                0 < f a ∧
+                  (∀ (β γ : ℝ) (t : ℕ), ↑t ≤ 1 / (50000 * μ * Real.log (1 / μ)) → 1 / 64 * f a ≤ f (hb g β γ a a t)) ∧
+                    ∀ (t : ℕ), f (nes g ((1 - √μ) / (1 + √μ)) a t) ≤ 2 * (1 - √μ) ^ t * f a
+info: grand-mission-4/lean/All.lean:16:0: @Ceil528.ceiling_528 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] {F : E → ℝ}
+  {G : E → E},
+  IsClass (1 / 1000) 1 F G →
+    F 0 = 0 → G 0 = 0 → ∀ (x₀ : E) (t : ℕ), 528 ≤ t → F (hb G (1753 / 2000) (99 / 125) x₀ x₀ (t + 1)) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:17:0: @ceiling_559 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] {F : E → ℝ} {G : E → E},
+  IsClass (1 / 1000) 1 F G →
+    F 0 = 0 → G 0 = 0 → ∀ (x₀ : E) (t : ℕ), 559 ≤ t → F (hb G (88 / 100) (738 / 1000) x₀ x₀ (t + 1)) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:18:0: heavy_ball_290_nesterov_165 : ∃ F G x₀,
+  IsClass (1 / 1000) 1 F G ∧
+    F 0 = 0 ∧
+      G 0 = 0 ∧
+        (∀ (x : PiLp 2 fun x => E9), 0 ≤ F x) ∧
+          ‖x₀‖ = 1 ∧
+            (∀ (β γ : ℝ), ∀ t ≤ 290, F x₀ / 1000 < F (hb G β γ x₀ x₀ (t + 1))) ∧
+              F (nes G ((1 - √(1 / 1000)) / (1 + √(1 / 1000))) x₀ 165) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:19:0: 'Tuning.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:20:0: 'Tuning.universal_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:21:0: 'Tuning.first_hitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:22:0: 'Tuning.Const.constant_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:23:0: 'Tuning.Ceil528.ceiling_528' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:24:0: 'Tuning.ceiling_559' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:25:0: 'Tuning.heavy_ball_290_nesterov_165' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

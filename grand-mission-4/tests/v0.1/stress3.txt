@@ -1,0 +1,2 @@
+kappa 100000 settings 897 horizon 20000; smallest log margin over the bound 54.923 at beta=0.988949 gamma=3.411633; solver residual 6.5e-10
+kappa 1e+07 settings 924 horizon 20000; smallest log margin over the bound 78.261 at beta=0.999112 gamma=2.123872; solver residual 9.4e-10

@@ -1,0 +1,4 @@
+6983 cells; 110164 random cell corners: smallest gap ratio 0.0010002 at beta 0.984573 gamma 1.582808 step 281
+6000 settings next to beta=0, beta=1, beta=1.699, gamma=2+2beta, gamma=0: smallest gap ratio 0.0011279 at (0.6838435594376403, np.float64(3.364585491603032), 290)
+length of the start: 1.000000000000
+full function, step count and gradient calls at the first success: Nesterov (155, 155) | heavy ball (0.93103, 0.6311) (312, 312) | (0.88, 0.738) (498, 498)

@@ -1,0 +1,2 @@
+$ rest_start.py 1 1e-3 40
+mu 0.001 settings 40 failures 0 | Lam needed: median 2e+09, max 1.7e+32 | steps to reach the orbit: median 393, max 826 | smallest tail slack 0.016

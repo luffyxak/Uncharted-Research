@@ -1,0 +1,4 @@
+objective <= potential 7 exact principal minors; smallest 3.5054271032395877e-12
+initial potential <= C*objective 3 exact principal minors; smallest 4.002944452158163e-12
+next potential <= rho*current 15 exact principal minors; smallest 8.494388469795611e-23
+528 exact bound 0.0009943635114392335 527 0.0010078689554421584 PASS

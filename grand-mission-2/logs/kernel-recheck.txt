@@ -1,0 +1,35 @@
+AllCases: 4 declarations accepted by the kernel
+AllTime: 4 declarations accepted by the kernel
+Cases: 8 declarations accepted by the kernel
+DecayPiece: 23 declarations accepted by the kernel
+FiniteTime: 5 declarations accepted by the kernel
+Growth: 44 declarations accepted by the kernel
+Interp: 11 declarations accepted by the kernel
+InterpInf: 1 declarations accepted by the kernel
+Main: 0 declarations accepted by the kernel
+OneCycle: 17 declarations accepted by the kernel
+OneData: 6 declarations accepted by the kernel
+OneFinal: 8 declarations accepted by the kernel
+OneFunction: 2 declarations accepted by the kernel
+OneMeasure: 9 declarations accepted by the kernel
+OneMulti: 5 declarations accepted by the kernel
+OneReal: 1 declarations accepted by the kernel
+OneRegion: 13 declarations accepted by the kernel
+OneStable: 5 declarations accepted by the kernel
+OneStart: 1 declarations accepted by the kernel
+Polygon: 22 declarations accepted by the kernel
+Projection: 18 declarations accepted by the kernel (final constructor comparison skipped)
+Prox: 5 declarations accepted by the kernel
+Quad: 30 declarations accepted by the kernel
+QuadNeg: 4 declarations accepted by the kernel
+Scalar: 23 declarations accepted by the kernel
+SharpFinal: 8 declarations accepted by the kernel
+SharpLocal: 6 declarations accepted by the kernel
+SharpPiece: 27 declarations accepted by the kernel
+SharpQuant: 8 declarations accepted by the kernel
+SharpRegion: 27 declarations accepted by the kernel
+Spiral: 12 declarations accepted by the kernel
+SpiralPiece: 24 declarations accepted by the kernel
+Sum: 5 declarations accepted by the kernel
+Versus: 2 declarations accepted by the kernel
+done

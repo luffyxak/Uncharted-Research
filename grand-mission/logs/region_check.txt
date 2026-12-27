@@ -1,0 +1,9 @@
+$ region_check.py 300000 2
+inside R: 300000 settings, failures 0, smallest relative margin 0.0089
+outside R: 285763 settings, failures 0
+$ region_check.py 300000 3
+inside R: 300000 settings, failures 0, smallest relative margin 0.0089
+outside R: 285661 settings, failures 0
+$ region_check.py 300000 11
+inside R: 300000 settings, failures 0, smallest relative margin 0.0089
+outside R: 285582 settings, failures 0

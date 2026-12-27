@@ -1,0 +1,14 @@
+10000-heavy_ball-audit: full 17842 / expected 17842, truncated 17787 / expected 17787, unresolved 0, max residual 5.27404023306186e-19: PASS
+10000-heavy_ball-as: full None / expected None, truncated None / expected None, unresolved 0, max residual 1.663552875666523e-19: PASS
+10000-nesterov-standard: full 5847 / expected 5847, truncated 5807 / expected 5807, unresolved 0, max residual 2.114105886798276e-19: PASS
+30000-heavy_ball-audit: full 63243 / expected 63243, truncated 62625 / expected 62625, unresolved 0, max residual 2.57085784765173e-15: PASS
+30000-nesterov-standard: full 11305 / expected 11305, truncated 11231 / expected 11231, unresolved 0, max residual 6.929153005366862e-20: PASS
+100000-nesterov-standard: full 22982 / expected 22982, truncated 22831 / expected 22831, unresolved 0, max residual 1.885735605182688e-19: PASS
+100000-heavy_ball-audit: full 305207 / expected 305207, truncated 302795 / expected 302795, unresolved 0, max residual 9.645815806155468e-19: PASS
+10000-heavy_ball-search: full 17324 / expected 17324, truncated 17352 / expected None, unresolved 0, max residual 2.031157584142971e-19: PASS
+30000-heavy_ball-search: full 62101 / expected 62101, truncated 62308 / expected None, unresolved 0, max residual 1.491015059778475e-19: PASS
+300000-nesterov-standard: full 43488 / expected 43488, truncated 43202 / expected 43202, unresolved 0, max residual 1.100614967326025e-19: PASS
+100000-heavy_ball-search: full 218596 / expected 218596, truncated 218773 / expected None, unresolved 0, max residual 8.258999297033047e-14: PASS
+300000-heavy_ball-search: full 668090 / expected 668090, truncated 669254 / expected None, unresolved 0, max residual 2.579917685388888e-16: PASS
+300000-heavy_ball-audit: full 917008 / expected 917008, truncated 911072 / expected 911072, unresolved 0, max residual 6.764802415927796e-16: PASS
+TOTAL 13 / 13

@@ -1,0 +1,14 @@
+kappa 10000   nesterov   standard                     beta 0.9801980198019802  gamma 1.0                  python 5847 long double 5847 same; unresolved 0 residual 6.4420926535890915e-20
+kappa 10000   heavy ball audit                        beta 0.9938876           gamma 0.09485              python 17842 long double 17842 same; unresolved 0 residual 6.4420926535890915e-20
+kappa 10000   heavy ball as printed in version 0.1; s beta 0.993888            gamma 0.09485              python None long double None same; unresolved 0 residual 9.0722163488920618e-20
+kappa 30000   nesterov   standard                     beta 0.9885192785921605  gamma 1.0                  python 11305 long double 11305 same; unresolved 0 residual 7.7954756201731471e-20
+kappa 30000   heavy ball audit                        beta 0.998031            gamma 0.02942              python 63243 long double 63243 same; unresolved 0 residual 1.1729583674721875e-15
+kappa 100000  nesterov   standard                     beta 0.9936953816334796  gamma 1.0                  python 22982 long double 22982 same; unresolved 0 residual 2.1821463454224265e-19
+kappa 100000  heavy ball audit                        beta 0.99954             gamma 0.00534              python 305207 long double 305207 same; unresolved 0 residual 1.3779169956053439e-18
+kappa 300000  nesterov   standard                     beta 0.9963551708005349  gamma 1.0                  python 43488 long double 43488 same; unresolved 0 residual 1.1006149673260254e-19
+kappa 300000  heavy ball audit                        beta 0.999832            gamma 0.00216              python 917008 long double 917008 same; unresolved 0 residual 4.8008275209812546e-16
+kappa 10000   heavy ball search                       beta 0.9937882241397319  gamma 0.09708229390528894  python 17324 long double 17324 same; unresolved 0 residual 8.4823573059958643e-19
+kappa 30000   heavy ball search                       beta 0.9980538285794129  gamma 0.029622501333442103 python 62101 long double 62101 same; unresolved 0 residual 1.5615250491235991e-19
+kappa 100000  heavy ball search                       beta 0.9993793346556733  gamma 0.009813864991632294 python 218596 long double 218596 same; unresolved 0 residual 1.048812912552799e-13
+kappa 300000  heavy ball search                       beta 0.9997772762310749  gamma 0.0037466988302898097 python 668090 long double 668090 same; unresolved 0 residual 5.8236543972158938e-17
+different: 0

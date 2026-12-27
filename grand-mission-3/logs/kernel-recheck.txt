@@ -1,0 +1,35 @@
+Main: 7 declarations accepted by the kernel
+Ceiling: 21 declarations accepted by the kernel
+General: 5 declarations accepted by the kernel
+Combine: 35 declarations accepted by the kernel
+Nes: 24 declarations accepted by the kernel
+Cover: 199 declarations accepted by the kernel (final constructor comparison skipped)
+Outer: 25 declarations accepted by the kernel
+Blk: 151 declarations accepted by the kernel (final constructor comparison skipped)
+Qd: 146 declarations accepted by the kernel (final constructor comparison skipped)
+Gen: 69 declarations accepted by the kernel
+CellSound: 48 declarations accepted by the kernel
+Sem: 107 declarations accepted by the kernel (final constructor comparison skipped)
+Sem2: 22 declarations accepted by the kernel
+Sem3: 48 declarations accepted by the kernel
+Imp: 9 declarations accepted by the kernel
+Taylor: 52 declarations accepted by the kernel
+Checker: 87 declarations accepted by the kernel (final constructor comparison skipped)
+Pack: 57 declarations accepted by the kernel
+Block: 9 declarations accepted by the kernel
+Scale: 2 declarations accepted by the kernel
+NegA: 4 declarations accepted by the kernel
+NegB: 2 declarations accepted by the kernel
+NegC: 3 declarations accepted by the kernel
+Quad: 30 declarations accepted by the kernel
+Sum: 5 declarations accepted by the kernel
+Prox: 5 declarations accepted by the kernel
+Projection: 18 declarations accepted by the kernel (final constructor comparison skipped)
+Scalar: 23 declarations accepted by the kernel
+Cert.Columns: 26 declarations accepted by the kernel
+Cert.Blocks: 82 declarations accepted by the kernel
+Cert.Col: 5 declarations accepted by the kernel
+Cert.Cells: 4205 declarations accepted by the kernel
+Cert.QP: 708 declarations accepted by the kernel
+Cert.T17: 539 declarations accepted by the kernel
+Cert.B5: 451 declarations accepted by the kernel

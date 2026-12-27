@@ -1,0 +1,3 @@
+T 500 seed 1 settings tried 73200 best setting 1-beta=0.03691 gamma=0.38719 error 6.63e-05
+T 1000 seed 1 settings tried 32880 best setting 1-beta=0.03799 gamma=0.37766 error 3.22e-09
+T 1000 seed 2 settings tried 32880 best setting 1-beta=0.03885 gamma=0.39471 error 2.05e-09

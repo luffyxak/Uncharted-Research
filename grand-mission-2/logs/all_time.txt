@@ -1,0 +1,16 @@
+A: 250 settings outside region9 ok; smallest max/bound = 3.574e+05
+B: kappa=1000 1-beta=3.01e-02 gamma=3.940e+00 K=4: 10100 interpolation inequalities hold (smallest slack/|dg|^2 4.9e-01); tube use 2.8e-14; smallest |x_t|/bound 2.0e+09
+B: kappa=1000 1-beta=1.79e-02 gamma=9.112e-02 K=30: 10100 interpolation inequalities hold (smallest slack/|dg|^2 1.2e+02); tube use 5.9e-13; smallest |x_t|/bound 2.6e+16
+B: kappa=1199 1-beta=3.00e-02 gamma=4.227e-01 K=14: 9900 interpolation inequalities hold (smallest slack/|dg|^2 4.3e-01); tube use 2.1e-14; smallest |x_t|/bound 3.7e+09
+A: 250 settings outside region9 ok; smallest max/bound = 4.156e+05
+B: kappa=1000 1-beta=4.38e-02 gamma=3.912e+00 K=4: 9702 interpolation inequalities hold (smallest slack/|dg|^2 4.9e-01); tube use 1.8e-14; smallest |x_t|/bound 2.0e+09
+B: kappa=1000 1-beta=1.79e-02 gamma=2.798e+00 K=4: 9702 interpolation inequalities hold (smallest slack/|dg|^2 1.2e+02); tube use 5.7e-14; smallest |x_t|/bound 5.7e+14
+B: kappa=1146 1-beta=2.06e-02 gamma=1.156e-01 K=27: 10100 interpolation inequalities hold (smallest slack/|dg|^2 2.3e+01); tube use 1.5e-13; smallest |x_t|/bound 1.8e+10
+A: 250 settings outside region9 ok; smallest max/bound = 5.892e+05
+B: kappa=1000 1-beta=8.15e-02 gamma=3.837e+00 K=4: 9702 interpolation inequalities hold (smallest slack/|dg|^2 4.6e-01); tube use 1.1e-14; smallest |x_t|/bound 2.0e+09
+B: kappa=1000 1-beta=1.79e-02 gamma=1.086e+00 K=8: 9702 interpolation inequalities hold (smallest slack/|dg|^2 1.2e+02); tube use 8.4e-14; smallest |x_t|/bound 2.3e+14
+B: kappa=1272 1-beta=2.70e-02 gamma=1.805e-01 K=21: 9900 interpolation inequalities hold (smallest slack/|dg|^2 2.4e-01); tube use 3.7e-14; smallest |x_t|/bound 4.2e+09
+A: 250 settings outside region9 ok; smallest max/bound = 2.979e+05
+B: kappa=1000 1-beta=1.87e-02 gamma=1.977e-01 K=20: 9900 interpolation inequalities hold (smallest slack/|dg|^2 1.2e+02); tube use 1.8e-13; smallest |x_t|/bound 9.1e+15
+B: kappa=1000 1-beta=4.81e-02 gamma=3.904e+00 K=4: 10100 interpolation inequalities hold (smallest slack/|dg|^2 4.8e-01); tube use 1.7e-14; smallest |x_t|/bound 2.0e+09
+B: kappa=3795 1-beta=1.44e-02 gamma=3.964e-01 K=14: 9900 interpolation inequalities hold (smallest slack/|dg|^2 4.4e-01); tube use 9.8e-17; smallest |x_t|/bound 1.1e+11

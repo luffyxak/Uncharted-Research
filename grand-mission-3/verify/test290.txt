@@ -1,0 +1,4 @@
+39 blocks; start value 992.2469415200405 thousandths; share of blocks 85.19694152004055
+Nesterov: first step at 0.1% of the gap: 155; at 180: 0.000247; QP residual 8.7e-14
+random settings 488959 decided by the quadratics 462715 with blocks 26244 violations 0
+smallest gap ratio within 290 steps: [(0.00103, 0.97507, 2.7178, 284), (0.001064, 0.96199, 0.4886, 238), (0.001065, 0.96135, 0.4888, 251), (0.001065, 0.96152, 0.4889, 250), (0.001065, 0.95961, 0.4882, 290)]

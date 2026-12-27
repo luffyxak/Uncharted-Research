@@ -1,0 +1,94 @@
+ℹ [2338/2339] Built All
+info: grand-mission-4/lean/All.lean:9:0: structure Tuning.IsClass.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (μ L : ℝ) (f : E → ℝ)
+  (g : E → E) : Prop
+number of parameters: 7
+fields:
+  Tuning.IsClass.lower : ∀ (x y : E), μ / 2 * ‖y - x‖ ^ 2 ≤ f y - f x - inner ℝ (g x) (y - x)
+  Tuning.IsClass.upper : ∀ (x y : E), f y - f x - inner ℝ (g x) (y - x) ≤ L / 2 * ‖y - x‖ ^ 2
+constructor:
+  Tuning.IsClass.mk.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {μ L : ℝ} {f : E → ℝ}
+    {g : E → E} (lower : ∀ (x y : E), μ / 2 * ‖y - x‖ ^ 2 ≤ f y - f x - inner ℝ (g x) (y - x))
+    (upper : ∀ (x y : E), f y - f x - inner ℝ (g x) (y - x) ≤ L / 2 * ‖y - x‖ ^ 2) : IsClass μ L f g
+info: grand-mission-4/lean/All.lean:10:0: def Tuning.hb.{u_1} : {E : Type u_1} → [inst : AddCommGroup E] → [Module ℝ E] → (E → E) → ℝ → ℝ → E → E → ℕ → E :=
+fun {E} [AddCommGroup E] [Module ℝ E] g β γ x₀ x₁ x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → E) x with
+      | 0 => fun x => x₀
+      | 1 => fun x => x₁
+      | t.succ.succ => fun x => x.1 + β • (x.1 - x.2.1) - γ • g x.1)
+      f
+info: grand-mission-4/lean/All.lean:11:0: def Tuning.nes.{u_1} : {E : Type u_1} → [inst : AddCommGroup E] → [Module ℝ E] → (E → E) → ℝ → E → ℕ → E :=
+fun {E} [AddCommGroup E] [Module ℝ E] g β x₀ x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → E) x with
+      | 0 => fun x => x₀
+      | 1 => fun x => x₀ - g x₀
+      | t.succ.succ => fun x => x.1 + β • (x.1 - x.2.1) - g (x.1 + β • (x.1 - x.2.1)))
+      f
+info: grand-mission-4/lean/All.lean:12:0: @universal : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 100000 →
+      ∀ {m : ℕ},
+        1 ≤ 2 ^ m * μ →
+          2 ^ m * μ ≤ 2 →
+            ∃ f g x₀,
+              IsClass μ 1 f g ∧
+                f 0 = 0 ∧
+                  g 0 = 0 ∧
+                    (∀ (x : PiLp 2 fun x => W3), 0 ≤ f x) ∧
+                      0 < f x₀ ∧
+                        (∀ (β γ : ℝ) (t : ℕ),
+                            ↑(t + 1) * μ ^ 2 ≤ 1 →
+                              μ ^ 6 * (1 - 200 * μ) ^ (2 * t) * f x₀ ≤ f (hb g β γ x₀ x₀ (t + 1))) ∧
+                          ∀ (t : ℕ), f (nes g ((1 - √μ) / (1 + √μ)) x₀ t) ≤ 2 * (1 - √μ) ^ t * f x₀
+info: grand-mission-4/lean/All.lean:13:0: universal_dim : ∀ (m : ℕ), Module.finrank ℝ (PiLp 2 fun x => W3) = 18 * m + 33
+info: grand-mission-4/lean/All.lean:14:0: @first_hitting : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 100000 →
+      ∃ m f g x₀,
+        2 ^ m * μ ≤ 2 ∧
+          IsClass μ 1 f g ∧
+            f 0 = 0 ∧
+              g 0 = 0 ∧
+                (∀ (x : PiLp 2 fun x => W3), 0 ≤ f x) ∧
+                  0 < f x₀ ∧
+                    ∀ (ε : ℝ),
+                      Real.exp (-(1 / μ)) ≤ ε →
+                        ε ≤ μ ^ 12 →
+                          (∀ (β γ : ℝ) (t : ℕ),
+                              f (hb g β γ x₀ x₀ (t + 1)) ≤ ε * f x₀ → Real.log (1 / ε) / (802 * μ) ≤ ↑t) ∧
+                            ∀ (t : ℕ), Real.log (2 / ε) / √μ ≤ ↑t → f (nes g ((1 - √μ) / (1 + √μ)) x₀ t) ≤ ε * f x₀
+info: grand-mission-4/lean/All.lean:15:0: @Const.constant_accuracy : ∀ {μ : ℝ},
+  0 < μ →
+    μ ≤ 1 / 1000 →
+      ∃ ι x f g a,
+        IsClass μ 1 f g ∧
+          f 0 = 0 ∧
+            g 0 = 0 ∧
+              (∀ (x : PiLp 2 fun x => Const.V), 0 ≤ f x) ∧
+                0 < f a ∧
+                  (∀ (β γ : ℝ) (t : ℕ), ↑t ≤ 1 / (50000 * μ * Real.log (1 / μ)) → 1 / 64 * f a ≤ f (hb g β γ a a t)) ∧
+                    ∀ (t : ℕ), f (nes g ((1 - √μ) / (1 + √μ)) a t) ≤ 2 * (1 - √μ) ^ t * f a
+info: grand-mission-4/lean/All.lean:16:0: @Ceil528.ceiling_528 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] {F : E → ℝ}
+  {G : E → E},
+  IsClass (1 / 1000) 1 F G →
+    F 0 = 0 → G 0 = 0 → ∀ (x₀ : E) (t : ℕ), 528 ≤ t → F (hb G (1753 / 2000) (99 / 125) x₀ x₀ (t + 1)) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:17:0: @ceiling_559 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] {F : E → ℝ} {G : E → E},
+  IsClass (1 / 1000) 1 F G →
+    F 0 = 0 → G 0 = 0 → ∀ (x₀ : E) (t : ℕ), 559 ≤ t → F (hb G (88 / 100) (738 / 1000) x₀ x₀ (t + 1)) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:18:0: heavy_ball_290_nesterov_165 : ∃ F G x₀,
+  IsClass (1 / 1000) 1 F G ∧
+    F 0 = 0 ∧
+      G 0 = 0 ∧
+        (∀ (x : PiLp 2 fun x => E9), 0 ≤ F x) ∧
+          ‖x₀‖ = 1 ∧
+            (∀ (β γ : ℝ), ∀ t ≤ 290, F x₀ / 1000 < F (hb G β γ x₀ x₀ (t + 1))) ∧
+              F (nes G ((1 - √(1 / 1000)) / (1 + √(1 / 1000))) x₀ 165) ≤ F x₀ / 1000
+info: grand-mission-4/lean/All.lean:19:0: 'Tuning.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:20:0: 'Tuning.universal_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:21:0: 'Tuning.first_hitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:22:0: 'Tuning.Const.constant_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:23:0: 'Tuning.Ceil528.ceiling_528' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:24:0: 'Tuning.ceiling_559' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: grand-mission-4/lean/All.lean:25:0: 'Tuning.heavy_ball_290_nesterov_165' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

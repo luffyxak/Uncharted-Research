@@ -1,0 +1,4 @@
+kappa 100000 seed 2712 settings 60 horizon 10000 pieces 113 (all) start 111.333361 failures 0 smallest log margin over the bound 57.913 at beta=0.9925718477820487 gamma=1.791320307885318 largest relative residual 1.4e-16
+kappa 300000 seed 2712 settings 60 horizon 10000 pieces 125 (all) start 123.142866365 failures 0 smallest log margin over the bound 58.915 at beta=0.9956559157806473 gamma=1.542927534441763 largest relative residual 1.4e-15
+kappa 1e+06 seed 2712 settings 60 horizon 10000 pieces 131 (all) start 129.047621814 failures 0 smallest log margin over the bound 67.323 at beta=0.9981895708944722 gamma=1.788198987959972 largest relative residual 5.6e-16
+kappa 1e+07 seed 2712 settings 60 horizon 10000 pieces 155 (all) start 152.666666943 failures 0 smallest log margin over the bound 88.707 at beta=0.9994491046735107 gamma=1.425599909196471 largest relative residual 3.1e-16

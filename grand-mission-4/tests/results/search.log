@@ -1,0 +1,4 @@
+kappa 10000 seed 2 tries 3502: smallest hit found 17324 at beta=0.9937882241397319 gamma=0.09708229390528894, largest residual 4.4e-16
+kappa 30000 seed 2 tries 2202: smallest hit found 62101 at beta=0.9980538285794129 gamma=0.029622501333442103, largest residual 5.3e-15
+kappa 100000 seed 2 tries 1302: smallest hit found 218596 at beta=0.9993793346556733 gamma=0.009813864991632294, largest residual 3.0e-15
+kappa 300000 seed 2 tries 902: smallest hit found 668090 at beta=0.9997772762310749 gamma=0.0037466988302898097, largest residual 6.6e-16

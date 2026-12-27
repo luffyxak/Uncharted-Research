@@ -1,0 +1,18 @@
+kappa 10000   complete                     nesterov   beta 0.9801980198019802   gamma 1.0      blocks 29 hit 5847   gap/level before 1.0005 at hit 0.9809  residual 0.0e+00
+kappa 10000   complete                     heavy ball beta 0.9938876            gamma 0.09485  blocks 29 hit 17842   gap/level before 1.0659 at hit 0.9665  residual 0.0e+00
+kappa 10000   complete                     heavy ball beta 0.993888             gamma 0.09485  blocks 29 hit None   gap/level before - at hit -  residual 0.0e+00
+kappa 10000   version 0.1 (corners <= 100) nesterov   beta 0.9801980198019802   gamma 1.0      blocks 10 hit 5807   gap/level before 1.0045 at hit 0.9848  residual 0.0e+00
+kappa 10000   version 0.1 (corners <= 100) heavy ball beta 0.9938876            gamma 0.09485  blocks 10 hit 17787   gap/level before 1.0410 at hit 0.9774  residual 0.0e+00
+kappa 10000   version 0.1 (corners <= 100) heavy ball beta 0.993888             gamma 0.09485  blocks 10 hit None   gap/level before - at hit -  residual 0.0e+00
+kappa 30000   complete                     nesterov   beta 0.9885192785921605   gamma 1.0      blocks 31 hit 11305   gap/level before 1.0070 at hit 0.9955  residual 0.0e+00
+kappa 30000   complete                     heavy ball beta 0.998031             gamma 0.02942  blocks 31 hit 63243   gap/level before 1.0016 at hit 0.9940  residual 8.3e-17
+kappa 30000   version 0.1 (corners <= 100) nesterov   beta 0.9885192785921605   gamma 1.0      blocks 10 hit 11231   gap/level before 1.0099 at hit 0.9985  residual 0.0e+00
+kappa 30000   version 0.1 (corners <= 100) heavy ball beta 0.998031             gamma 0.02942  blocks 10 hit 62625   gap/level before 1.0087 at hit 0.9963  residual 8.3e-17
+kappa 100000  complete                     nesterov   beta 0.9936953816334796   gamma 1.0      blocks 35 hit 22982   gap/level before 1.0029 at hit 0.9967  residual 0.0e+00
+kappa 100000  complete                     heavy ball beta 0.99954              gamma 0.00534  blocks 35 hit 305207   gap/level before 1.0017 at hit 0.9999  residual 0.0e+00
+kappa 100000  version 0.1 (corners <= 100) nesterov   beta 0.9936953816334796   gamma 1.0      blocks 10 hit 22831   gap/level before 1.0043 at hit 0.9980  residual 0.0e+00
+kappa 100000  version 0.1 (corners <= 100) heavy ball beta 0.99954              gamma 0.00534  blocks 10 hit 302795   gap/level before 1.0004 at hit 0.9968  residual 0.0e+00
+kappa 300000  complete                     nesterov   beta 0.9963551708005349   gamma 1.0      blocks 39 hit 43488   gap/level before 1.0031 at hit 0.9995  residual 0.0e+00
+kappa 300000  complete                     heavy ball beta 0.999832             gamma 0.00216  blocks 39 hit 917008   gap/level before 1.0002 at hit 0.9999  residual 1.6e-16
+kappa 300000  version 0.1 (corners <= 100) nesterov   beta 0.9963551708005349   gamma 1.0      blocks 10 hit 43202   gap/level before 1.0014 at hit 0.9978  residual 0.0e+00
+kappa 300000  version 0.1 (corners <= 100) heavy ball beta 0.999832             gamma 0.00216  blocks 10 hit 911072   gap/level before 1.0005 at hit 0.9995  residual 1.6e-16

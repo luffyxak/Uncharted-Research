@@ -1,0 +1,8 @@
+fastest heavy ball found: 311 steps at momentum 0.93220 step 0.6213 (c=9.16); samples 191
+   321 0.98198 0.6641
+   330 0.92965 0.6147
+   331 0.98154 0.6219
+   332 0.98109 0.1421
+   333 0.98321 0.3217
+   336 0.98335 0.3012
+plain steps: [(1.0, 3169), (1.9, 1668)] standard quadratic tuning: 0.8811 3.7585 min ratio over 2500 steps 0.0022

@@ -1,0 +1,4 @@
+points 41200 (launch planes active at 23840), disagreements 0
+largest relative difference to the C++ solver 2.1e-07, to the explicit programme (K<=96) 5.4e-10
+largest dual residual: implicit oracle 2.6e-13, against all listed corners 2.9e-16
+points where the C++ solver itself reports that its stricter stopping rule was not met: 369 (blends of the two launch planes; no run in this project visits one)

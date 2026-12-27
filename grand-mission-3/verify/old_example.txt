@@ -1,0 +1,13 @@
+386 pieces, 1016 variables
+Nesterov   beta 0 gamma 0: first step with gap <= 0.001 of the start: 131  (ratio there 9.8319e-04, one step before 1.0320e-03)
+heavy ball beta 0 gamma 0.8: first step with gap <= 0.001 of the start: 167  (ratio there 9.8816e-04, one step before 1.0035e-03)
+heavy ball beta 0 gamma 0.9: first step with gap <= 0.001 of the start: 148  (ratio there 9.9568e-04, one step before 1.0129e-03)
+heavy ball beta 0 gamma 0.95: first step with gap <= 0.001 of the start: 140  (ratio there 9.9942e-04, one step before 1.0177e-03)
+heavy ball beta 0 gamma 1: first step with gap <= 0.001 of the start: 133  (ratio there 9.9936e-04, one step before 1.0186e-03)
+heavy ball beta 0 gamma 1.05: first step with gap <= 0.001 of the start: 127  (ratio there 9.9260e-04, one step before 1.0127e-03)
+heavy ball beta 0 gamma 1.1: first step with gap <= 0.001 of the start: 121  (ratio there 9.9731e-04, one step before 1.0184e-03)
+heavy ball beta 0 gamma 1.5: first step with gap <= 0.001 of the start: 89  (ratio there 9.9060e-04, one step before 1.0193e-03)
+heavy ball beta 0 gamma 1.9: first step with gap <= 0.001 of the start: 70  (ratio there 9.9968e-04, one step before 1.0363e-03)
+heavy ball beta 0 gamma 2: first step with gap <= 0.001 of the start: -1  (ratio there 0.0000e+00, one step before 0.0000e+00)
+heavy ball beta 0.5 gamma 1: first step with gap <= 0.001 of the start: 74  (ratio there 9.6646e-04, one step before 1.0031e-03)
+heavy ball beta 0.88 gamma 1: first step with gap <= 0.001 of the start: 203  (ratio there 9.9358e-04, one step before 1.0115e-03)

@@ -1,0 +1,2 @@
+$ one_function.py 1e-3 24 60
+mu 0.001 pieces 4682 steps 1158 settings 61 | smallest rate 0.98539 at beta 0.96410 gamma 0.5214 (in region: True) | theorem: at least 0.98200 | gradient descent 0.99900, Nesterov-type 0.96838 | Polyak setting 1.00232

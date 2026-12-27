@@ -1,0 +1,4 @@
+kappa 10000 eps 1.00e-48: Nesterov 5807; fastest heavy ball found 17786 (beta 0.993888 gamma 0.09485, (1-beta)kappa=61.12, gamma/(1-beta)=15.52), 1111 settings; proved lower bound 1378, Nesterov bound 11122; hb/(kappa log(1/eps))=0.0161
+kappa 30000 eps 1.88e-54: Nesterov 11231; fastest heavy ball found 61648 (beta 0.998031 gamma 0.02942, (1-beta)kappa=59.08, gamma/(1-beta)=14.94), 2156 settings; proved lower bound 4627, Nesterov bound 21547; hb/(kappa log(1/eps))=0.0166
+kappa 100000 eps 1.00e-60: Nesterov 22831; fastest heavy ball found 294489 (beta 0.999540 gamma 0.00534, (1-beta)kappa=46.01, gamma/(1-beta)=11.60), 896 settings; proved lower bound 17226, Nesterov bound 43908; hb/(kappa log(1/eps))=0.0213
+kappa 300000 eps 1.88e-66: Nesterov 43202; fastest heavy ball found 883534 (beta 0.999832 gamma 0.00216, (1-beta)kappa=50.54, gamma/(1-beta)=12.83), 288 settings; proved lower bound 56610, Nesterov bound 83272; hb/(kappa log(1/eps))=0.0195

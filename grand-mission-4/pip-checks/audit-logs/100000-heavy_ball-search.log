@@ -1,0 +1,37 @@
+block 4 completed; numerical fallback unresolved 0; generic 38; final block contribution 8.23849e-67
+block 6 completed; numerical fallback unresolved 0; generic 28; final block contribution 8.25677e-67
+block 8 completed; numerical fallback unresolved 0; generic 21; final block contribution 8.26281e-67
+block 12 completed; numerical fallback unresolved 0; generic 15; final block contribution 8.26611e-67
+block 16 completed; numerical fallback unresolved 0; generic 11; final block contribution 8.26701e-67
+block 24 completed; numerical fallback unresolved 0; generic 8; final block contribution 8.26747e-67
+block 32 completed; numerical fallback unresolved 0; generic 6; final block contribution 8.26757e-67
+block 48 completed; numerical fallback unresolved 0; generic 4; final block contribution 8.26763e-67
+block 64 completed; numerical fallback unresolved 0; generic 3; final block contribution 8.26765e-67
+block 96 completed; numerical fallback unresolved 0; generic 2; final block contribution 8.26766e-67
+block 128 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 192 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 256 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 384 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 512 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 768 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 1024 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 1536 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 2048 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 3072 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 4096 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 6144 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 8192 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 12288 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 16384 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 24576 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 32768 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 49152 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 65536 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 98304 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 131072 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 196608 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 262144 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 393216 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+block 524288 completed; numerical fallback unresolved 0; generic 1; final block contribution 8.26766e-67
+FINAL kappa 100000 beta 0.9993793346556733 gamma 0.009813864991632294 Nesterov 0 calls 8798510 generic 161 unresolved 0 max relative KKT gap 8.258999297033047e-14 full start 111.333360999952 trunc start 87.52383719039045
+full first hit 218596 truncated first hit 218773 cutoff 251385; ratios at truncated hit: full 0.7770750265955314 x threshold; at final 2.768628978910502e-07
