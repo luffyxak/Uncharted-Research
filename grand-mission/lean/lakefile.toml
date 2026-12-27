@@ -1,0 +1,44 @@
+name = "tuning"
+defaultTargets = ["HeavyBall", "RestStart"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "Scalar"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "Polygon"
+
+[[lean_lib]]
+name = "Cycle"
+
+[[lean_lib]]
+name = "HeavyBall"
+
+
+[[lean_lib]]
+name = "Sum"
+
+[[lean_lib]]
+name = "Prox"
+
+[[lean_lib]]
+name = "Linear"
+
+[[lean_lib]]
+name = "Forced"
+
+[[lean_lib]]
+name = "RestLocal"
+
+[[lean_lib]]
+name = "Piece"
+
+[[lean_lib]]
+name = "RestStart"

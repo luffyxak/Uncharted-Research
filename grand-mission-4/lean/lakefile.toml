@@ -1,0 +1,16 @@
+name = "tower4"
+defaultTargets = ["Tower4"]
+
+[[require]]
+name = "tuning3"
+path = "../../grand-mission-3/lean"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "Tower4"
+roots = ["Tower", "Const", "Bounds", "All"]
+globs = ["All", "Tower.+", "Const.+", "Bounds.+"]

@@ -1,0 +1,11 @@
+name = "tuning3"
+defaultTargets = ["Tuning"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "Tuning"
+roots = ["Blk", "Block", "Ceiling", "CellSound", "Checker", "Combine", "Cover", "Gen", "General", "Imp", "Main", "NegA", "NegB", "NegC", "Nes", "Outer", "Pack", "Projection", "Prox", "Qd", "Quad", "Scalar", "Scale", "Sem", "Sem2", "Sem3", "Sum", "Taylor", "Cert"]

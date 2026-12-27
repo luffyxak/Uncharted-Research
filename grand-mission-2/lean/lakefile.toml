@@ -1,0 +1,109 @@
+name = "tuning2"
+defaultTargets = ["Main"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "Scalar"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "Prox"
+
+[[lean_lib]]
+name = "Sum"
+
+[[lean_lib]]
+name = "Polygon"
+
+[[lean_lib]]
+name = "Quad"
+
+[[lean_lib]]
+name = "QuadNeg"
+
+[[lean_lib]]
+name = "Interp"
+
+[[lean_lib]]
+name = "Spiral"
+
+[[lean_lib]]
+name = "Growth"
+
+[[lean_lib]]
+name = "SpiralPiece"
+
+[[lean_lib]]
+name = "Cases"
+
+[[lean_lib]]
+name = "FiniteTime"
+
+[[lean_lib]]
+name = "InterpInf"
+
+[[lean_lib]]
+name = "SharpRegion"
+
+[[lean_lib]]
+name = "SharpLocal"
+
+[[lean_lib]]
+name = "SharpPiece"
+
+[[lean_lib]]
+name = "SharpFinal"
+
+[[lean_lib]]
+name = "SharpQuant"
+
+[[lean_lib]]
+name = "DecayPiece"
+
+[[lean_lib]]
+name = "AllCases"
+
+[[lean_lib]]
+name = "AllTime"
+
+[[lean_lib]]
+name = "OneCycle"
+
+[[lean_lib]]
+name = "OneData"
+
+[[lean_lib]]
+name = "OneRegion"
+
+[[lean_lib]]
+name = "OneStable"
+
+[[lean_lib]]
+name = "OneFunction"
+
+[[lean_lib]]
+name = "OneMulti"
+
+[[lean_lib]]
+name = "OneReal"
+
+[[lean_lib]]
+name = "OneMeasure"
+
+[[lean_lib]]
+name = "OneFinal"
+
+[[lean_lib]]
+name = "Versus"
+
+[[lean_lib]]
+name = "OneStart"
+
+[[lean_lib]]
+name = "Main"
