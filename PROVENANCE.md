@@ -26,4 +26,4 @@ Some comments inside proof files and programs still name files that are not here
 - `REPORT` or "round" in some comments: internal reports and earlier stages of the project.
 
 ## Work of others
-No file of Mathlib or of another project is included. Lean, Mathlib and the Python packages are downloaded by the reader and keep their own licences. Results of others are credited in Section 2 of the paper and in the `LITERATURE.md` files.
+No file of Mathlib or of another project is included. Lean, Mathlib and the Python packages are downloaded by the reader and keep their own licences. `Recheck.lean` follows the method of the Lean community's `lean4checker`: it replays compiled declarations through Lean's kernel with `Lean.Replay`. Results of others are credited in Section 2 of the paper and in the `LITERATURE.md` files.
