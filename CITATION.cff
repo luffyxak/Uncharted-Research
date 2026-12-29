@@ -8,7 +8,8 @@ authors:
     family-names: Menpara
     affiliation: "Independent Researcher, India; Uncharted Research Project"
 version: "1.0"
-date-released: "2026-12-27"
+doi: 10.5281/zenodo.25758441
+date-released: "2026-12-29"
 repository-code: "https://github.com/luffyxak/Uncharted-Research"
 license: Apache-2.0
 keywords:
@@ -27,7 +28,8 @@ preferred-citation:
       family-names: Menpara
       affiliation: "Independent Researcher, India; Uncharted Research Project"
   version: "1.0"
-  date-released: "2026-12-27"
+  doi: 10.5281/zenodo.25758441
+  date-released: "2026-12-29"
   year: 2026
   month: 12
   url: "https://github.com/luffyxak/Uncharted-Research"

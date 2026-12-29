@@ -171,9 +171,9 @@ Please write to [akshaymenapara@gmail.com](mailto:akshaymenapara@gmail.com).
 
 ## How to cite
 
-> Akshay Menpara. *One function against every tuning: finite-time lower bounds for the heavy-ball method with a logarithmic-dimensional construction.* Research preprint, version 1.0, 27 December 2026. Not peer reviewed. https://github.com/luffyxak/Uncharted-Research
+> Akshay Menpara. *One function against every tuning: finite-time lower bounds for the heavy-ball method with a logarithmic-dimensional construction.* Research preprint, version 1.0, 29 December 2026. Not peer reviewed. https://doi.org/10.5281/zenodo.25758441
 
-There is no DOI or arXiv number. The same data are in [CITATION.cff](CITATION.cff).
+The preprint is on Zenodo under this DOI. There is no arXiv number. The same data are in [CITATION.cff](CITATION.cff).
 
 ## Licence
 
